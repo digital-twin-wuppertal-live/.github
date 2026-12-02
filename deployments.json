@@ -1,0 +1,606 @@
+{
+ "org": "digital-twin-wuppertal-live",
+ "source": "cismet/carma",
+ "intro": "Die Stadt Wuppertal baut unter der Projektbezeichnung **DigiTal Zwilling** seit dem Jahr 2023 einen Urbanen Digitalen Zwilling auf. Hierbei handelt es sich um eines der drei großen Umsetzungsprojekte aus der bis Ende 2026 laufenden Phase B des Wuppertaler Smart-City-Projekts [smart.wuppertal](https://smart.wuppertal.de/strategie/strategieprozess.php). Das Projekt wird im Rahmen der dritten Session des Förderprogramms Smart Cities made in Germany vom Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen gefördert. Als Projektträger fungiert die Kreditanstalt für Wiederaufbau KfW.\n\nDer DigiTal Zwilling ist ein „System of Systems“. Insbesondere umfasst er eine Reihe an Web-Applikationen, die den DigiTal Zwilling für die Nutzerinnen und Nutzer erschließen. Diese Applikationen werden hier unter der github-Organisationsbezeichnung „digital-twin-wuppertal-live“ projektbegleitend, also beginnend mit lauffähigen Prototypen, publiziert. Das Flaggschiff dieser Applikationen wird eine generische Anwendung sein, in der man sich seine Arbeitsumgebung aus allen Daten, Diensten und Funktionen des DigiTal Zwillings frei zusammenstellen kann. Darüber hinaus werden wir einige Anwendungen für breitere Themenkomplexe (**Fachzwillinge**) und eine Vielzahl themenspezifischer Applikationen (**Teilzwillinge**) bereitstellen. Mit den Teilzwillingen bedienen wir konkrete und wiederkehrende Informationsbedarfe. So können die Nutzerinnen und Nutzer z. B. mit dem Teilzwilling „Starkregengefahrenkarte“ die Gefährdung ihrer Grundstücke durch mögliche Starkregenereignisse untersuchen.\n\nDie seit 2016 von der Stadt Wuppertal entwickelten modernen Web-Kartenanwendungen **TopicMaps Wuppertal** werden wir sukzessive zu Teilzwillingen und damit zu Anwendungskomponenten des Digital Zwillings qualifizieren.",
+ "apps": [
+  {
+   "repo": "baederkarte",
+   "project": "baederkarte",
+   "name": "Bäderkarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/baederkarte/",
+   "deployed": {
+    "at": "2025-10-31T10:09:01Z",
+    "commit": "160b8424bb8bccc8acf940bb537699ec7e67f857",
+    "title": "Update version.json based on patch",
+    "version": "2.0.7"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-baederkarte-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
+    "deployed": {
+     "at": "2026-11-26T19:57:05Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.0.7"
+    }
+   }
+  },
+  {
+   "repo": "belis-desktop",
+   "project": "belis-desktop",
+   "name": "BelIS Desktop",
+   "family": "desktop",
+   "url": "https://digital-twin-wuppertal-live.github.io/belis-desktop/",
+   "deployed": {
+    "at": "2026-10-15T14:34:09Z",
+    "commit": "bccee543a2724875159eb699b07c74cb1c8112aa",
+    "title": "add option for marker from url",
+    "version": "0.10.2"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/belis-desktop",
+    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
+    "deployed": {
+     "at": "2026-12-02T13:24:28Z",
+     "commit": "010a7be0652d2a34a1f0650f7f07410823738863",
+     "title": "#879 allow mast-only code on new masts",
+     "version": "0.10.2"
+    }
+   }
+  },
+  {
+   "repo": "bplan-auskunft",
+   "project": "bplan-auskunft",
+   "name": "B-Plan-Auskunft Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/bplan-auskunft/",
+   "deployed": {
+    "at": "2026-07-07T06:43:38Z",
+    "commit": "f093182440b900c9c296024489e8267f4fd3ab0f",
+    "title": "update infobox headers",
+    "version": "2.3.11"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-bplan-auskunft-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
+    "deployed": {
+     "at": "2026-11-26T19:49:05Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.3.11"
+    }
+   }
+  },
+  {
+   "repo": "elektromobilitaet",
+   "project": "e-auto-ladestation",
+   "name": "E-Auto-Ladestationskarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/elektromobilitaet/",
+   "deployed": {
+    "at": "2025-11-17T13:48:49Z",
+    "commit": "cb13e69252cdb9600a7c4b8e9de94aaa472be9bf",
+    "title": "Update version.json based on patch",
+    "version": "2.1.6"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-e-auto-ladestationen-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
+    "deployed": {
+     "at": "2026-11-27T13:15:56Z",
+     "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+     "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)",
+     "version": "2.1.6"
+    }
+   }
+  },
+  {
+   "repo": "ebikes",
+   "project": "e-bikes",
+   "name": "E-Fahrrad-Karte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/ebikes/",
+   "deployed": {
+    "at": "2025-11-17T13:53:28Z",
+    "commit": "5071374df4b663d0060ae79d4ff28dad64c1bbf2",
+    "title": "Update version.json based on patch",
+    "version": "2.1.6"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-e-bikes",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
+    "deployed": {
+     "at": "2026-11-30T15:21:12Z",
+     "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+     "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map",
+     "version": "2.1.6"
+    }
+   }
+  },
+  {
+   "repo": "floodingmap",
+   "project": "floodingmap-wuppertal",
+   "name": "Hochwassergefahrenkarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/floodingmap/",
+   "deployed": {
+    "at": "2026-05-12T16:26:05Z",
+    "commit": "d568822bcbca59e6c9ca507c6023e7275b948366",
+    "title": "Update version.json based on patch",
+    "version": "3.0.5"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/floodingmap-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
+    "deployed": {
+     "at": "2026-12-01T11:15:37Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "3.0.5"
+    }
+   }
+  },
+  {
+   "repo": "fnp-inspektor",
+   "project": "fnp-inspektor",
+   "name": "FNP-Inspektor Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/fnp-inspektor/",
+   "deployed": {
+    "at": "2026-06-17T09:31:23Z",
+    "commit": "50fa83fdbb0bc646f82a034e8a316729e17defc6",
+    "title": "fix(fnp-inspektor): tolerate missing document meta.json instead of crashing",
+    "version": "2.3.11"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/fnp-inspektor-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
+    "deployed": {
+     "at": "2026-11-26T19:55:44Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.3.11"
+    }
+   }
+  },
+  {
+   "repo": "generic-topicmap",
+   "project": "generic-topicmap",
+   "name": "Generic Topicmap",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/generic-topicmap/",
+   "deployed": {
+    "at": "2026-04-07T10:35:50Z",
+    "commit": "66464ee1a63b5ac97115e229f4f7827a22869f0a",
+    "title": "Update version.json based on patch",
+    "version": "2.4.2"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/generic-topicmap",
+    "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
+    "deployed": {
+     "at": "2026-12-01T11:17:36Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "2.4.2"
+    }
+   }
+  },
+  {
+   "repo": "geoportal",
+   "project": "geoportal",
+   "name": "Geoportal Wuppertal",
+   "family": "geoportal",
+   "url": "https://digital-twin-wuppertal-live.github.io/geoportal/",
+   "deployed": {
+    "at": "2026-11-25T09:32:00Z",
+    "commit": "4dc3f986d111af01e4ea528bdc7199f512c7e55f",
+    "title": "show vector style links",
+    "version": "1.3.14"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/geoportal",
+    "url": "https://carma-dev-deployments.github.io/geoportal/",
+    "deployed": {
+     "at": "2026-12-01T11:19:47Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "1.3.14"
+    }
+   }
+  },
+  {
+   "repo": "hitzeinderstadt",
+   "project": "hitzeinderstadt",
+   "name": "Hitze in Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/hitzeinderstadt/",
+   "deployed": {
+    "at": "2025-10-31T10:24:01Z",
+    "commit": "271264b709790d9549ef3fca44ef718497f93d80",
+    "title": "Update version.json based on patch",
+    "version": "2.0.5"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-hitzeinderstadt-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
+    "deployed": {
+     "at": "2026-12-01T11:13:07Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "2.0.5"
+    }
+   }
+  },
+  {
+   "repo": "kita-finder",
+   "project": "kita-finder",
+   "name": "Kita-Finder Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/kita-finder/",
+   "deployed": {
+    "at": "2026-05-11T17:55:39Z",
+    "commit": "2b1c1c727d03a8638f3669feb3c927ed0a021d35",
+    "title": "#645 hide temporary remove all drafts button",
+    "version": "2.0.8"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-kita-finder-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
+    "deployed": {
+     "at": "2026-11-26T19:55:15Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.0.8"
+    }
+   }
+  },
+  {
+   "repo": "klimaorte",
+   "project": "klimaorte",
+   "name": "Klimaortkarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/klimaorte/",
+   "deployed": {
+    "at": "2025-11-17T14:30:41Z",
+    "commit": "0d3061c4baae1439c060296d94762f31a2e0276c",
+    "title": "Update version.json based on patch",
+    "version": "2.1.7"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-klimaorte-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
+    "deployed": {
+     "at": "2026-11-26T19:52:13Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.1.7"
+    }
+   }
+  },
+  {
+   "repo": "kulturstadtplan",
+   "project": "kulturstadtplan",
+   "name": "Kulturstadtplan Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/kulturstadtplan/",
+   "deployed": {
+    "at": "2025-10-31T10:07:09Z",
+    "commit": "f81955473671a2cca0059ed5de11b1c3fd6c7f7c",
+    "title": "Update version.json based on patch",
+    "version": "2.0.7"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-kulturstadtplan",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
+    "deployed": {
+     "at": "2026-11-26T19:54:50Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "2.0.7"
+    }
+   }
+  },
+  {
+   "repo": "lagis-desktop",
+   "project": "lagis-desktop",
+   "name": "LagIS Desktop",
+   "family": "desktop",
+   "url": "https://digital-twin-wuppertal-live.github.io/lagis-desktop/",
+   "deployed": {
+    "at": "2026-12-02T11:18:23Z",
+    "commit": "a01e295ff98f034d0d35d762c489f3c280ce8b6d",
+    "title": "#877 use live verdis api in lagis",
+    "version": "1.11.1"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/lagis-desktop",
+    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
+    "deployed": {
+     "at": "2026-12-02T13:24:01Z",
+     "commit": "010a7be0652d2a34a1f0650f7f07410823738863",
+     "title": "#879 allow mast-only code on new masts",
+     "version": "1.11.1"
+    }
+   }
+  },
+  {
+   "repo": "legals",
+   "project": "legals",
+   "name": "Impressum und Datenschutz",
+   "family": "legal",
+   "url": "https://digital-twin-wuppertal-live.github.io/legals/",
+   "deployed": {
+    "at": "2025-11-04T06:40:45Z",
+    "commit": "0e219bb55d52711dfddc3ca3ca68962410ba37c9",
+    "title": "hide collapsible button in infobox when on mobile",
+    "version": null
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/legals",
+    "url": "https://carma-dev-deployments.github.io/legals/",
+    "deployed": {
+     "at": "2025-11-10T13:51:20Z",
+     "commit": "e13d6b106296d29cdf87c1daa747fa54867160ac",
+     "title": "Fix transitions (#449)",
+     "version": null
+    }
+   }
+  },
+  {
+   "repo": "luftmessstationen",
+   "project": "luftmessstationen",
+   "name": "Luftmessstationskarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/luftmessstationen/",
+   "deployed": {
+    "at": "2025-11-17T13:56:10Z",
+    "commit": "d96d3a3987732ac317a0e2b17b9ea34e40a23dda",
+    "title": "Update version.json based on patch",
+    "version": "1.1.8"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-luftmessstationen-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
+    "deployed": {
+     "at": "2026-12-01T11:12:59Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "1.1.8"
+    }
+   }
+  },
+  {
+   "repo": "potenzialflaechen-online",
+   "project": "potenzialflaechen-online",
+   "name": "Potenzialflächen-Online Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/potenzialflaechen-online/",
+   "deployed": {
+    "at": "2026-05-12T16:18:02Z",
+    "commit": "b76ba82b36e2fcf157a26c83b18f744a45332ed0",
+    "title": "Update version.json based on patch",
+    "version": "1.3.8"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/potenzialflaechen-online",
+    "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
+    "deployed": {
+     "at": "2026-12-01T11:14:09Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "1.3.8"
+    }
+   }
+  },
+  {
+   "repo": "rainhazardmap",
+   "project": "rainhazardmap-wuppertal",
+   "name": "Starkregengefahrenkarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/rainhazardmap/",
+   "deployed": {
+    "at": "2025-10-31T10:21:47Z",
+    "commit": "8f20a972a26085d0c5138df7d6b6ac637b176819",
+    "title": "Update version.json based on patch",
+    "version": "3.6.4"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/rainhazardmap-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
+    "deployed": {
+     "at": "2026-11-27T13:14:28Z",
+     "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+     "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)",
+     "version": "3.6.4"
+    }
+   }
+  },
+  {
+   "repo": "stadtplan",
+   "project": "stadtplan",
+   "name": "Online-Stadtplan Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/stadtplan/",
+   "deployed": {
+    "at": "2026-11-16T10:52:39Z",
+    "commit": "b6e41544fd5b274a6aea5ae6d41e67bb14c4cebd",
+    "title": "Update version.json based on patch",
+    "version": "3.0.3"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-stadtplan-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
+    "deployed": {
+     "at": "2026-11-30T15:19:42Z",
+     "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+     "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map",
+     "version": "3.0.3"
+    }
+   }
+  },
+  {
+   "repo": "tz-baumbewirtschaftung",
+   "project": "tz-baumbewirtschaftung",
+   "name": "Teilzwilling Baumbewirtschaftung Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/tz-baumbewirtschaftung/",
+   "deployed": {
+    "at": "2026-10-30T10:38:40Z",
+    "commit": "d230ac58637accfc00e6dbe22e340308e72f7c30",
+    "title": "fix(utils): avoid double slash in DAQ request URL",
+    "version": "0.8.1"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/tz-baumbewirtschaftung",
+    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
+    "deployed": {
+     "at": "2026-11-30T15:15:11Z",
+     "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+     "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map",
+     "version": "0.8.1"
+    }
+   }
+  },
+  {
+   "repo": "tz-leerstandsmanagement",
+   "project": "tz-leerstandsmanagement",
+   "name": "Leerstandsmanagement Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/tz-leerstandsmanagement/",
+   "deployed": {
+    "at": "2026-09-29T10:23:10Z",
+    "commit": "396dbd6248c925aa6d7fd8549949537951c420c1",
+    "title": "feat(tz-leerstandsmanagement): frame non-live databases, live on wunda-api",
+    "version": "0.2.0"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/tz-leerstandsmanagement",
+    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
+    "deployed": {
+     "at": "2026-11-30T15:18:22Z",
+     "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+     "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map",
+     "version": "0.2.0"
+    }
+   }
+  },
+  {
+   "repo": "umweltalarm",
+   "project": "umweltalarm",
+   "name": "Umweltalarm Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/umweltalarm/",
+   "deployed": {
+    "at": "2026-05-12T16:15:55Z",
+    "commit": "7ad1a60aa8da7443c550d5c80a5ee443f940cc14",
+    "title": "update secondary info footer",
+    "version": "1.3.5"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/umweltalarm",
+    "url": "https://carma-dev-deployments.github.io/umweltalarm/",
+    "deployed": {
+     "at": "2026-11-26T19:50:13Z",
+     "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+     "title": "dynamic styling toggles can be greyed out while another option is selected",
+     "version": "1.3.5"
+    }
+   }
+  },
+  {
+   "repo": "verdis-desktop",
+   "project": "verdis-desktop",
+   "name": "VerDIS Desktop",
+   "family": "desktop",
+   "url": "https://digital-twin-wuppertal-live.github.io/verdis-desktop/",
+   "deployed": {
+    "at": "2026-04-21T09:39:24Z",
+    "commit": "ce840ebf23c836d7fdc2c56ed5361c2f4c64c599",
+    "title": "update verdis-dektop live deployment",
+    "version": "1.5.0"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/verdis-desktop",
+    "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
+    "deployed": {
+     "at": "2026-12-01T11:14:20Z",
+     "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+     "title": "fix(utils): detect PR previews by the carma-pr-deployments host",
+     "version": "1.5.0"
+    }
+   }
+  },
+  {
+   "repo": "vorhabenkarte",
+   "project": "vorhabenkarte",
+   "name": "Vorhabenkarte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/vorhabenkarte/",
+   "deployed": {
+    "at": "2026-12-02T07:28:26Z",
+    "commit": "1c04a76e2508f20d0d260c413ab7615fc178b363",
+    "title": "ci: keep the PR preview overview on the org home page current",
+    "version": "1.1.0"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-vorhabenkarte-wuppertal",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
+    "deployed": {
+     "at": "2026-12-02T09:08:37Z",
+     "commit": "656b3d7cddea58393e390727fb691f1fe15baad2",
+     "title": "#804 fix live lagis e2e test",
+     "version": "1.1.0"
+    }
+   }
+  },
+  {
+   "repo": "xandride",
+   "project": "x-and-ride",
+   "name": "Park+Ride-Karte Wuppertal",
+   "family": "maps",
+   "url": "https://digital-twin-wuppertal-live.github.io/xandride/",
+   "deployed": {
+    "at": "2025-11-17T13:50:54Z",
+    "commit": "9d7890a69973018856a4a80e054a105864645b32",
+    "title": "Update version.json based on patch",
+    "version": "2.0.7"
+   },
+   "dev": {
+    "repo": "carma-dev-deployments/topicmaps-xandride",
+    "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
+    "deployed": {
+     "at": "2026-11-27T13:17:42Z",
+     "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+     "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)",
+     "version": "2.0.7"
+    }
+   }
+  }
+ ],
+ "missing": [
+  {
+   "repo": "ehrenamtskarte",
+   "project": "ehrenamtskarte",
+   "name": "ehrenamtskarte"
+  }
+ ],
+ "others": [
+  {
+   "repo": "buga-haengebruecke-web-vr-app",
+   "description": "Digital Twin — Hängebrücke Wuppertal Interactive 3D Model of the Wuppertal Suspension Bridge",
+   "url": "https://digital-twin-wuppertal-live.github.io/buga-haengebruecke-web-vr-app/"
+  },
+  {
+   "repo": "deployment_template",
+   "description": "Use this template to create new deployment projects",
+   "url": "https://digital-twin-wuppertal-live.github.io/deployment_template/"
+  },
+  {
+   "repo": "sourcecode-mirror",
+   "description": "Quellcode der Live-Anwendungen des DigiTal Zwillings Wuppertal, automatisch aus carma erzeugt",
+   "url": null
+  }
+ ]
+}
